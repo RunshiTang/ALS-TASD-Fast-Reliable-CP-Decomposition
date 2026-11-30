@@ -1,0 +1,9 @@
+# Generated simulation outputs
+results/
+figures/
+
+# Local R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
